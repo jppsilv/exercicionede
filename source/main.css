@@ -1,0 +1,22 @@
+.navbar {
+    background-color: #41e1ae;
+}
+.nav .nav-link.active {
+    background-color: #fff;
+    color:#065d2f;
+}
+
+.nav .nav-link,
+.navbar-brand 
+.navbar-brand:hover {
+    color: #fff;
+}
+
+body{
+    font-family: "Roboto", sans-serif;
+    }
+
+    .navbar-brand {
+        font-family: "Pacifico", cursive;
+    }
+    
